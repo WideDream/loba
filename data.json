@@ -1,0 +1,10 @@
+{
+  "salary": 1000000.0,
+  "incomes": [],
+  "expenses": [
+    {
+      "description": "umu",
+      "amount": 100.0
+    }
+  ]
+}
